@@ -1,0 +1,14 @@
+node_modules/
+.sop/
+.DS_Store
+
+# Local AI coding workspace state. The publishable plugin files live at root
+# `.codex-plugin/`, `skills/`, and `platforms/`.
+.claude/
+.codex/
+.cursor/
+.agents/
+.comet/
+.codegraph/
+openspec/
+
