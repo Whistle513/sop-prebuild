@@ -1,0 +1,15 @@
+---
+description: SOP Prebuild Review before coding with Feishu documents
+alwaysApply: true
+---
+
+If a development task includes Feishu PRD/TRD/document links:
+
+1. Complete requirements analysis and technical design first.
+2. Before coding, use Feishu MCP or another available Feishu document tool to fetch the documents.
+3. Save snapshots under `.sop/runs/<timestamp>/feishu/`.
+4. Run `node bin/sop-review.js review --mode passive --stage prebuild`.
+5. Show the generated report.
+6. Wait for user confirmation before editing implementation files.
+
+If the user explicitly asks to review, compare, audit, or check consistency between Feishu documents and local documents, run the review in `--mode active`.

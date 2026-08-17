@@ -1,0 +1,42 @@
+{
+  "name": "sop-prebuild",
+  "version": "0.1.0",
+  "description": "Pre-coding SOP review for comparing Feishu source documents with local AI coding design docs.",
+  "author": {
+    "name": "Whistle513",
+    "url": "https://github.com/Whistle513"
+  },
+  "homepage": "https://github.com/Whistle513/sop-prebuild",
+  "repository": "https://github.com/Whistle513/sop-prebuild",
+  "license": "MIT",
+  "keywords": [
+    "sop",
+    "prebuild",
+    "feishu",
+    "lark",
+    "ai-coding",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SOP Prebuild",
+    "shortDescription": "Review Feishu docs against local design before coding.",
+    "longDescription": "SOP Prebuild adds a pre-coding review checkpoint for AI coding workflows. It compares Feishu source-of-truth documents with local requirements and design documents, then outputs an advisory differences report before implementation starts.",
+    "developerName": "Whistle513",
+    "category": "Productivity",
+    "capabilities": [
+      "Review",
+      "CLI",
+      "Workflow"
+    ],
+    "websiteURL": "https://github.com/Whistle513/sop-prebuild",
+    "defaultPrompt": [
+      "Review Feishu PRD/TRD against local design.",
+      "Run SOP Prebuild before coding.",
+      "Compare Feishu docs with OpenSpec design."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

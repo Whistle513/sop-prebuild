@@ -1,0 +1,26 @@
+{
+  "name": "sop-prebuild",
+  "version": "0.1.0",
+  "description": "Pre-coding SOP review for comparing Feishu source documents with local AI coding design docs.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Whistle513/sop-prebuild.git"
+  },
+  "homepage": "https://github.com/Whistle513/sop-prebuild#readme",
+  "bugs": {
+    "url": "https://github.com/Whistle513/sop-prebuild/issues"
+  },
+  "type": "module",
+  "bin": {
+    "sop-review": "./bin/sop-review.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fission-ai/openspec": "^1.4.1",
+    "commander": "^14.0.3",
+    "fast-glob": "^3.3.3"
+  }
+}
